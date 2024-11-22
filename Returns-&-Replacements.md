@@ -11,7 +11,7 @@ For a quick review of what the workflow should like to submit a return, please t
 
 Returns management involves several key activities, including creating returns, understanding the reasons behind returns, and managing the items involved in a return. Below is a step-by-step guide on how to use the returns-related resources in the POS Portal API.
 
-### Step 1: Create and Manage Returns or a Replacement
+### Step 1: Create and Manage Returns or Replacements
 
 Creating and managing returns is the first step in the returns management process. This involves initiating a return for a specific order or item and tracking its progress.
 
