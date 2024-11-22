@@ -1,5 +1,3 @@
-# Returns
-
 ## Overview
 
 The **Returns** functionality in the POS Portal API is essential for handling product returns efficiently. This guide will walk you through the process of using the returns-related resources, including **Returns**, **Return Reasons**, and **Return Items**, to effectively manage and process returns within your system.
