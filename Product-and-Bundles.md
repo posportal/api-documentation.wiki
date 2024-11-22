@@ -56,7 +56,7 @@ Some products may have associated digital resources, such as manuals, software, 
   ```http
   GET /v2/products/{id}/downloads
 
-##Summary
+## Summary
 Effective product management is key to maintaining an organized and user-friendly catalog. By leveraging the product object and related resources in the POS Portal API, you can efficiently manage product details, configurations, bundles, categories, and downloads. This ensures that your products are presented accurately and appealingly, helping to drive sales and improve customer satisfaction.
 
 For more detailed information on each endpoint and its parameters, please refer to the POS Portal OpenAPI Documentation for [Products](https://api.posportal.com/swagger-ui/index.html#/Product) and [Bundles](https://api.posportal.com/swagger-ui/index.html#/Bundle).
