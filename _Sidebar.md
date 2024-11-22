@@ -9,7 +9,7 @@
     * [Deployment Projects](https://github.com/posportal/api-documentation/wiki/Deployment-Projects)
   * [Consigned Inventory](https://github.com/posportal/api-documentation/wiki/Consigned-Inventory)
   * [Deployed Equipment](https://github.com/posportal/api-documentation/wiki/Deployed-Equipment)
-  * [Returns](https://github.com/posportal/api-documentation/wiki/Returns-&-Replacements)
+  * [Returns & Replacements](https://github.com/posportal/api-documentation/wiki/Returns-&-Replacements)
 
 
 * [Webhook Events](https://github.com/posportal/api-documentation/wiki/Webhooks-Events-Overview)
