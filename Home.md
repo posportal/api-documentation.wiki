@@ -2,7 +2,7 @@
 ![image](https://github.com/user-attachments/assets/6d6d2bd5-54b6-4907-b144-f89b92b4f476)
 # Introduction to the POS Portal API
 
-Welcome to the POS Portal API documentation. This guide provides a comprehensive overview of how to effectively use our API to manage the entire lifecycle of an order, from creating and managing merchants to fulfilling orders, handling returns, and tracking deployed equipment. This introduction offers a holistic, workflow-centric view, demonstrating how each resource works together to streamline your operations and ensure seamless order management.
+Welcome to the POS Portal API documentation. This guide provides a comprehensive overview of how to effectively use our API to manage the entire lifecycle of an order, from creating and managing merchants to fulfilling orders, handling returns & replacements, and tracking deployed equipment. This introduction offers a holistic, workflow-centric view, demonstrating how each resource works together to streamline your operations and ensure seamless order management.
 
 If you're ready to dive straight into the technical details, check out our [OpenAPI Documentation](https://api.posportal.com/swagger-ui/index.html).
 
@@ -35,11 +35,11 @@ Once the order has shipped, the products transition into their next phase—depl
 1. **Track Deployed Equipment:** The API enables you to monitor the status of deployed equipment, providing visibility into where each piece of equipment is and its current condition.
 2. **Update Equipment Status:** Over time, deployed equipment may require maintenance or updates. The API allows you to manage these changes, ensuring that all equipment remains functional and up-to-date.
 
-### Step 4: Managing Returns
+### Step 4: Managing Returns & Replacements
 
-In some cases, products may need to be returned. The [**Returns Management**](https://github.com/posportal/api-documentation/wiki/Returns) resources enable you to handle product returns efficiently, ensuring that items are correctly processed, tracked, and credited. However, returns are not required to be managed via the API and are independent of the ordering process. In fact, Portal Access is often the preferred method for most clients when submitting returns. 
+In some cases, products may need to be returned or replaced. The [**Returns Management**](https://github.com/posportal/api-documentation/wiki/Returns) resources enable you to handle product returns efficiently, ensuring that items are correctly processed, tracked, and credited. However, returns and replacements are not required to be managed via the API and are independent of the ordering process. In fact, Portal Access is often the preferred method for most clients when submitting returns or replacements. 
 
-1. **Initiate a Return:** Use the API to create and manage return requests, specifying the items being returned and the reason for the return.
+1. **Initiate a Return or Replacement:** Use the API to create and manage return requests, specifying the items being returned and the reason for the return.
 2. **Track Return Status:** Monitor the progress of returns, ensuring that they are processed in a timely manner and that the necessary adjustments are made to the order or merchant account.
 
 #### Consigned Inventory Management
