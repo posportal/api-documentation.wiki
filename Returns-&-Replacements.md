@@ -9,7 +9,7 @@ The **Returns** functionality in the POS Portal API is essential for handling pr
 For a quick review of what the workflow should like to submit a return, please the review the image below:
 ![image](https://github.com/user-attachments/assets/385ac518-678e-491e-8aed-2561e8c06bba)
 
-## Managing Returns
+## Managing Returns and Replacements
 
 Returns management involves several key activities, including creating returns, understanding the reasons behind returns, and managing the items involved in a return. Below is a step-by-step guide on how to use the returns-related resources in the POS Portal API.
 
