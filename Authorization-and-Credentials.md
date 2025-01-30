@@ -15,16 +15,16 @@ Our preferred method of distributing credentials is through LastPass. You can cr
 
 ## Last Pass Instructions:
 1.	Email Notification:
-o	The recipient receives an email from LastPass indicating that Kevin Cowan has shared a secure note.
-o	The email includes a link to access the shared note.
+	The recipient receives an email from LastPass indicating that Kevin Cowan has shared a secure note.
+	The email includes a link to access the shared note.
 2.	Account Requirement:
-o	If the recipient already has a LastPass account, they can log in to their account to access the note.
-o	If they don’t have a LastPass account, they will need to create one (free or paid) to view the note. The email provides instructions for this.
+	If the recipient already has a LastPass account, they can log in to their account to access the note.
+	If they don’t have a LastPass account, they will need to create one (free or paid) to view the note. The email provides instructions for this.
 3.	Viewing the Note:
-o	Once logged in, the recipient will see the note in the "Shared with Me" folder within their LastPass vault.
+	Once logged in, the recipient will see the note in the "Shared with Me" folder within their LastPass vault.
 4.	Action Required:
-o	If the recipient needs to set up a LastPass account, they must follow the prompts to sign up before accessing the note.
-o	If they already have an account, they simply log in and navigate to their vault to find the shared note.
+	If the recipient needs to set up a LastPass account, they must follow the prompts to sign up before accessing the note.
+	If they already have an account, they simply log in and navigate to their vault to find the shared note.
 
 
 Once you have your credentials, you can use them to authenticate API requests via OAuth 2.0, ensuring secure and authorized interactions with the POS Portal API.
