@@ -13,7 +13,7 @@ _Note: We recommend completing development in the Sandbox before requesting Prod
 
 Our preferred method of distributing credentials is through LastPass. You can create a free account [here](https://www.lastpass.com/) to receive them. If this method doesn’t work for you we can arrange an alternative.
 
-## Last Pass Instructions:
+## LastPass Instructions:
 1.	Email Notification:
 	The recipient receives an email from LastPass indicating that Kevin Cowan has shared a secure note.
 	The email includes a link to access the shared note.
