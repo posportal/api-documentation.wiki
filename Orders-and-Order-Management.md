@@ -2,8 +2,8 @@
 
 The **Orders** object in the POS Portal API is central to managing customer purchases, from the initial order creation to tracking and fulfilling those orders. This guide provides a step-by-step process for creating and managing orders using the POS Portal API.
 
-For a quick review of what the workflow should like to submit and order, please the review the image below:
-![image](https://github.com/user-attachments/assets/f322614f-b1ea-4bae-a00e-d9571f8fdd9c)
+For a quick review of what the workflow should look like to submit an order, please review the image below:
+[![Workflow](https://github.com/user-attachments/assets/f322614f-b1ea-4bae-a00e-d9571f8fdd9c)](https://github.com/user-attachments/assets/f322614f-b1ea-4bae-a00e-d9571f8fdd9c)
 
 ## Creating an Order
 
