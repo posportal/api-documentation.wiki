@@ -4,8 +4,10 @@ The **Returns** functionality in the POS Portal API is essential for handling pr
 
 **NOTE:** Returns are not required to be managed via the API and are independent of the ordering process. In fact, Portal Access is often the preferred method for most clients when submitting returns.
 
-For a quick review of what the workflow should like to submit a return, please the review the image below:
-![image](https://github.com/user-attachments/assets/385ac518-678e-491e-8aed-2561e8c06bba)
+
+For a quick review of what the workflow should look like to submit a return, please review the image below (click on the image to enlarge it):
+[![Workflow](https://github.com/user-attachments/assets/385ac518-678e-491e-8aed-2561e8c06bba)](https://github.com/user-attachments/assets/385ac518-678e-491e-8aed-2561e8c06bba)
+
 
 ## Managing Returns and Replacements
 
