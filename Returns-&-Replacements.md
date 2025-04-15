@@ -45,7 +45,7 @@ Understanding why products are returned is critical for improving your products 
 Managing the specific items involved in a return is crucial for ensuring that all returned products are accounted for and processed appropriately.
 
 - **Get Return Items**  
-  Retrieve detailed information about the items involved in a return using this endpoint. This includes information such as the product ID, quantity, and condition of the returned items. This endpoint helps you keep track of each item being returned, ensuring that your inventory records are accurate and up-to-date.
+  Retrieve detailed information about the items involved in a return using this endpoint. This includes information such as the product ID, quantity, and condition of the returned items. This endpoint helps you keep track of each item being returned, ensuring that your inventory records are accurate and up-to-date. If this request returns no items, please check with your POS Portal account manager as some account configuration is required for this request to return applicable data.
 
   ```http
   GET /v2/returns/{entity}/{id}/items
