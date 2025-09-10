@@ -59,7 +59,16 @@ After creating an order, you can retrieve and manage it using several resources.
   GET /v2/orders/{id}
 
 - **Manage Order Status**  
-  You can update the status of an order (e.g., mark as shipped, cancel).
+  - **DRAFT** (set by Customer)  
+    When creating a new order, you can initialize it in a `DRAFT` status.  
+    - Allows you to immediately retrieve the order from POS Portal.  
+    - You can add/remove items and update device configurations while in this state.  
+    - When the order is ready for fulfillment, you must PATCH the order to `OPEN`.
+
+  - **OPEN** (set by Customer)  
+    Indicates that the order is finalized and ready for processing.  
+    - Once set to `OPEN`, POS Portal begins fulfillment.  
+    - At this stage, no further structural changes (items/configurations) can be made.
   ```http
   PATCH /v2/orders/{id}
 
