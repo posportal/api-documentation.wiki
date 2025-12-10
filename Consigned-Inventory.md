@@ -11,7 +11,7 @@ Consigned inventory management involves tracking the stock levels at  each POS P
 The first step in managing consigned inventory is to retrieve detailed information about the inventory that is currently consigned to a specific location.
 
 - **Get Consigned Inventory**  
-  Use this endpoint to retrieve a list of all consigned inventory items associated with a specific merchant or location. This allows you to monitor inventory levels and track which items are still owned by the supplier. The response will include details such as product IDs, quantities, and status of each consigned item, helping you maintain accurate records of the inventory at customer locations.
+  Use this endpoint to retrieve a list of all consigned inventory items associated with a specific merchant or location. This allows you monitor inventory levels and track which items are still owned by you, but have not shipped out from a POS Portal facility. The response will include details such as product IDs, quantities, and status of each consigned item, helping you maintain accurate records of the inventory at customer locations.
 
   ```http
   GET /v2/inventory/consigned
