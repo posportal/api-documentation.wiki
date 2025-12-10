@@ -65,4 +65,4 @@ To ensure that consigned inventory levels are sufficient to meet customer demand
 
 Effective management of consigned inventory is crucial for maintaining accurate stock levels and ensuring customer satisfaction. By using the consigned inventory resources in the POS Portal API, you can track inventory usage, update records in real-time, and automate replenishment processes to keep your operations running smoothly.
 
-For more detailed information on each endpoint and its parameters, please refer to the [POS Portal API Documentation](#).
+For more detailed information on each endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Inventory).
