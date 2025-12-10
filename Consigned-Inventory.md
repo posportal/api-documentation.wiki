@@ -6,15 +6,25 @@ The **Consigned Inventory** resources in the POS Portal API are essential for ma
 
 Consigned inventory management involves tracking the stock levels at  each POS Portal warehouse location, ensuring that the inventory is accurately recorded, and managing its use over time. Below are the key steps for using the consigned inventory resources in the POS Portal API.
 
-### Step 1: Retrieve Consigned Inventory
+### Retrieve Consigned Inventory for All Products
 
 The first step in managing consigned inventory is to retrieve detailed information about the inventory that is currently consigned to a specific location.
 
 - **Get Consigned Inventory**  
-  Use this endpoint to retrieve a list of all consigned inventory items associated with a specific merchant or location. This allows you monitor inventory levels and track which items are still owned by you, but have not shipped out from a POS Portal facility. The response will include details such as product IDs, quantities, and status of each consigned item, helping you maintain accurate records of the inventory at customer locations.
+  Use this endpoint to retrieve a list of all consigned inventory items. This allows you monitor inventory levels and track which items are still owned by you, but have not shipped out from a POS Portal facility. The response will include details such as product IDs, quantities, and status of each consigned item.
 
   ```http
   GET /v2/inventory/consigned
+
+### Retrieve Consigned Inventory for Individual Products
+
+The first step in managing consigned inventory is to retrieve detailed information about the inventory that is currently consigned to a specific location.
+
+- **Get Consigned Inventory by Product**  
+  Use this endpoint to retrieve consigned inventory by item. This allows you monitor inventory levels and track which item is still owned by you, but has not shipped out from a POS Portal facility. The response will include details such as product IDs, quantities, and status of the consigned item.
+
+  ```http
+  GET /v2/inventory/consigned{productId}
 
 
 ## Summary
