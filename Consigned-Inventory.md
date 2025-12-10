@@ -1,10 +1,10 @@
 ## Overview
 
-The **Consigned Inventory** resources in the POS Portal API are essential for managing inventory that is stored at a customer’s location but remains owned by the supplier until it is used or sold. This guide will walk you through how to use these resources to effectively track and manage consigned inventory within your system.
+The **Consigned Inventory** resources in the POS Portal API are essential for managing inventory that is stored at a POS Portal warehouse location but remains owned by the by the client until it is used or sold. This guide will walk you through how to use these resources to effectively track and manage consigned inventory within our system.
 
 ## Managing Consigned Inventory
 
-Consigned inventory management involves tracking the stock levels at customer sites, ensuring that the inventory is accurately recorded, and managing its use over time. Below are the key steps for using the consigned inventory resources in the POS Portal API.
+Consigned inventory management involves tracking the stock levels at  each POS Portal warehouse location, ensuring that the inventory is accurately recorded, and managing its use over time. Below are the key steps for using the consigned inventory resources in the POS Portal API.
 
 ### Step 1: Retrieve Consigned Inventory
 
