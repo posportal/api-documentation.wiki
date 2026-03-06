@@ -47,4 +47,4 @@ The response will indicate whether the address is valid or if there are any issu
 
 Accurate shipping and address validation are key to successful order fulfillment. By using the shipping and address validation resources provided by the POS Portal API, you can ensure that your orders are delivered accurately and on time, improving customer satisfaction and reducing the risk of returns or undelivered packages.
 
-For more detailed information on each endpoint and its parameters, please refer to the [POS Portal API Documentation](#).
+For more detailed information on each endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Shipping).
