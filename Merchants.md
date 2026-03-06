@@ -87,4 +87,4 @@ In some cases, you may need to remove a merchant from the system, either due to 
 
 Effective merchant management is crucial for maintaining accurate records and ensuring smooth operations. By using the merchant resources in the POS Portal API, you can create, update, retrieve, and delete merchant accounts as needed, keeping your system organized and efficient.
 
-For more detailed information on each endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Merchant).
+For more detailed information on the Merchant endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Merchant).
