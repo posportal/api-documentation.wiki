@@ -121,6 +121,6 @@ To get KSIs and DIDs (as well as serial number, product id, etc.) after the orde
 ## Summary
 Managing orders with the POS Portal API is a streamlined process that involves retrieving product details, configuring the order, adding items, managing shipping, and finalizing the order. By following the steps outlined in this guide, you can efficiently create and manage orders, ensuring timely and accurate delivery to your customers.
 
-For more detailed information on each endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Order).
+For more detailed information on the Order endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Order).
 
 
