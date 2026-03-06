@@ -40,4 +40,4 @@ Tracking the status of deployment projects is crucial for ensuring that all asso
 
 Managing deployment projects effectively is key to ensuring that all orders associated with a project are handled efficiently and on time. By using the deployment project resources in the POS Portal API, you can track progress, monitor status, and manage all aspects of your deployment projects seamlessly.
 
-For more detailed information on each endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Return).
+For more detailed information on each endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Deployment%20Project).
