@@ -51,4 +51,4 @@ Managing the specific items involved in a return is crucial for ensuring that al
   GET /v2/returns/{entity}/{id}/items
 
 
-For more detailed information on each endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Return).
+For more detailed information on the Returns endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Return).
