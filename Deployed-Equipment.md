@@ -46,4 +46,4 @@ As equipment is used, it may need updates or maintenance. Keeping the deployed e
 
 Effective management of deployed equipment is key to ensuring that all devices in the field are properly tracked, maintained, and updated throughout their lifecycle. By using the deployed equipment resources in the POS Portal API, you can keep detailed records, monitor equipment status, and manage updates or maintenance as needed.
 
-For more detailed information on each endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Deployed%20Equipment).
+For more detailed information on the Deployed Equipment endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Deployed%20Equipment).
