@@ -21,7 +21,7 @@ With Webhooks, you can:
 
 ### [Call Tags](https://github.com/posportal/api-documentation/wiki/Call-Tag-Entity): Simplify Return Logistics
 - **Call Tag Created**: Manage returns seamlessly with instant notifications when a return request is initiated.
-- **Items Received**: Get updates when returned items reach your warehouse.
+- **Items Received**: Get updates when returned items reach our warehouse.
 - **Delinquent Billing**: Be informed when return deadlines are missed, triggering delinquent billing actions.
 - **Items Received After Delinquent Billing**: Update records when delinquent items are eventually returned.
 - **Call Tag Cancelled**: Keep your operations in sync by knowing when a call tag is cancelled.
