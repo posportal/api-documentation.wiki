@@ -16,7 +16,7 @@ With Webhooks, you can:
 
 ### [Packages](https://github.com/posportal/api-documentation/wiki/Package-Entity): Track Deliveries in Real Time
 - **Order Shipped**: Receive shipment details, including tracking numbers and shipping dates.
-- **Delivery Confirmed**: Know the exact moment a package is delivered for closing out transactions.
+- **Delivery Confirmed**: Know when a package has been delivered for closing out transactions.
 - **Delivery Expired/Failed**: Stay informed when deliveries encounter issues, allowing you to respond quickly to customer concerns.
 
 ### [Call Tags](https://github.com/posportal/api-documentation/wiki/Call-Tag-Entity): Simplify Return Logistics
