@@ -85,11 +85,6 @@ Shipping is a critical component of order management. After finalizing the order
   ```http
   GET /v2/orders/{id}/shipping
 
-- **Add Shipping Address**  
-  Provide the shipping address for the order to ensure accurate delivery.
-  ```http
-  POST /v2/shipping/address
-
 ### Step 6: Finalizing the Order
 Once all items and shipping details are confirmed, the order can be finalized.
 
