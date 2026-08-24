@@ -1,16 +1,18 @@
 ## Overview
 
-The **Returns** functionality in the POS Portal API is used to manage product returns and replacements. This guide provides an overview of the returns-related resources, including **Returns**, **Return Reasons**, and **Return Items**, as well as important considerations when creating replacement orders.
+The **Returns** functionality in the POS Portal API is used to manage product returns and replacements. This guide provides an overview of the returns-related resources, including **Returns**, **Return Reasons**, **Return Items**, and **Call Tags**, as well as important considerations when creating return and replacement orders.
 
 **NOTE:** Returns are not required to be managed via the API and are independent of the ordering process. In fact, Portal Access is often the preferred method for most clients when submitting returns.
 
 For a quick review of the workflow for submitting a return, please review the image below (click on the image to enlarge it):
+
 [![Workflow](https://github.com/user-attachments/assets/385ac518-678e-491e-8aed-2561e8c06bba)](https://github.com/user-attachments/assets/385ac518-678e-491e-8aed-2561e8c06bba)
 
 
 ## Managing Returns and Replacements
 
-Returns management involves creating returns or replacements, identifying the equipment being returned, selecting return reasons, and, when applicable, determining the configuration for a replacement device.
+Returns management involves creating returns or replacements, identifying the equipment being returned, selecting return reasons, determining how the RMA/Call Tag will be issued, and, when applicable, determining the configuration for a replacement device.
+
 
 ### Step 1: Create and Manage Returns or Replacements
 
@@ -30,6 +32,7 @@ To initiate a return or replacement for an order or specific item, use the follo
   GET /v2/returns/{id}
   ```
 
+
 ### Step 2: Understand Return Reasons
 
 The POS Portal API provides standardized return reasons that can be used when creating a return or replacement.
@@ -41,6 +44,7 @@ The POS Portal API provides standardized return reasons that can be used when cr
   ```http
   GET /v2/returns/reasons/{type}
   ```
+
 
 ### Step 3: Manage Return Items
 
@@ -67,6 +71,7 @@ The two primary values are:
 
 - `RETURN` - The device is being returned and no replacement device is expected to be shipped.
 - `REPLACEMENT` - The device is being returned and POS Portal should send a replacement device.
+
 
 #### Returning a Device
 
@@ -146,6 +151,7 @@ When replacing a serialized device, configuration requirements should be evaluat
 
 The configuration originally assigned to the deployed equipment may still be valid. However, configurations can change over time, so clients should not assume that the original configuration is always available for the replacement device.
 
+
 #### Retrieve the Existing Device Configuration
 
 Use the deployed equipment resource to retrieve information about the device being replaced:
@@ -210,6 +216,118 @@ For example, a replacement may contain only a `returnItems` entry:
 If additional products need to be shipped as part of the return, those products can be included separately within the top-level `items` array.
 
 
+### Step 7: Determine How the Call Tag/RMA Will Be Issued
+
+The `issuedBy` field on the Create Return request determines how the Call Tag/RMA is issued and how the return is expected to get back to POS Portal.
+
+The available values are:
+
+- `POS`
+- `CLIENT`
+- `ELECTRONIC`
+
+
+#### `issuedBy = POS`
+
+Use `POS` when POS Portal is responsible for issuing the physical RMA/Call Tag.
+
+In this scenario:
+
+- POS Portal creates the Call Tag record.
+- POS Portal sends the physical RMA materials needed for the merchant to return the device.
+- The Call Tag remains open until the returned equipment is received and processed by POS Portal Operations.
+
+Example:
+
+```json
+"issuedBy": "POS"
+```
+
+
+#### `issuedBy = CLIENT`
+
+Use `CLIENT` when the client is responsible for coordinating and sending the equipment back to POS Portal.
+
+In this scenario:
+
+- POS Portal creates the Call Tag record.
+- POS Portal does **not** send the RMA or return materials to the merchant.
+- The client manages the return shipment.
+- The Call Tag acts as the expected return record so POS Portal Operations can associate the equipment with the appropriate return when it is received.
+- The status of the Call Tag can be viewed through available API resources or reporting.
+
+Example:
+
+```json
+"issuedBy": "CLIENT"
+```
+
+
+#### `issuedBy = ELECTRONIC`
+
+An `ELECTRONIC` Call Tag behaves similarly to a client-issued Call Tag, with one key difference: POS Portal electronically sends the RMA to the merchant.
+
+In this scenario:
+
+- POS Portal creates the Call Tag record.
+- POS Portal sends an email containing the RMA for the merchant to print and use when returning the equipment.
+- The merchant uses the electronically provided RMA to send the device back to POS Portal.
+- The Call Tag remains open until the returned equipment is received and processed.
+
+Example:
+
+```json
+"issuedBy": "ELECTRONIC"
+```
+
+> **Important:** `ELECTRONIC` can only be used when `returnItems.type = RETURN`. It cannot be used for a `REPLACEMENT`.
+
+
+#### Example: Electronically Issued Return
+
+For an electronically issued RMA, the return item should be submitted as a `RETURN` and `issuedBy` should be set to `ELECTRONIC`.
+
+```json
+{
+  "issuedBy": "ELECTRONIC",
+  "returnItems": [
+    {
+      "type": "RETURN",
+      "productType": "SERIALIZED",
+      "deployedEquipmentId": 10847806,
+      "quantity": 1,
+      "problem": "Device no longer needed",
+      "reason": {
+        "id": 1
+      }
+    }
+  ]
+}
+```
+
+At a high level:
+
+- `POS` = POS Portal issues the physical return materials.
+- `CLIENT` = The client manages the return shipment; POS Portal creates the Call Tag record only.
+- `ELECTRONIC` = POS Portal creates the Call Tag record and emails the RMA to the merchant for printing.
+
+
+### Step 8: Additional Call Tags
+
+In some cases, an additional Call Tag may need to be issued for an existing return. An additional Call Tag creates a **new RMA** for equipment that is already expected to be returned to POS Portal.
+
+For example, an additional Call Tag may be needed if the merchant has not returned the equipment within the expected timeframe or needs another RMA to complete the return.
+
+Additional Call Tags can be issued as either:
+
+- `CLIENT` - The client is responsible for providing the new RMA and coordinating the return with the merchant.
+- `ELECTRONIC` - POS Portal creates the new RMA and emails it to the merchant to print and use for the return.
+
+Issuing an additional Call Tag does **not** create another return order or change the equipment expected back. It provides an additional RMA for the existing return.
+
+> **Important:** An `ELECTRONIC` additional Call Tag can only be used for a `RETURN`, not a `REPLACEMENT`.
+
+
 ## Key Considerations
 
 When integrating with the Returns API, keep the following behaviors in mind:
@@ -221,5 +339,8 @@ When integrating with the Returns API, keep the following behaviors in mind:
 - For a `REPLACEMENT`, `returnItems.modernConfiguration` identifies the configuration to apply to the outgoing replacement device.
 - Configurations should be evaluated when the replacement is created because the original device configuration may no longer be valid.
 - Multiple devices can be returned or replaced within the same return request, with configuration information associated independently with each applicable `returnItems` entry.
+- The `issuedBy` field determines how the Call Tag/RMA is issued.
+- `ELECTRONIC` can only be used with a `RETURN`; it cannot be used for a `REPLACEMENT`.
+- Additional Call Tags can be used to issue a new RMA for equipment that is already expected to be returned.
 
 For more detailed information on the Returns endpoint and its parameters, please refer to the [POS Portal API Documentation](https://api.posportal.com/swagger-ui/index.html#/Return).
